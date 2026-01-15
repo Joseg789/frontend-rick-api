@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Rick Api</title>
+  </head>
+  <body>
+    <h1>Obtener Personajes de la api</h1>
+    <label for="characterName">Introduce el nombre de tu personaje</label>
+    <input
+      type="text"
+      name="characterName"
+      id="characterName"
+      placeholder="Rick Sanchez"
+    />
+    <button onclick="getInfo()">Obtener Informacion</button>
+    <button onclick="getInfoAll()">Obtener todos los personajes</button>
+    <div id="apiInfo"></div>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
